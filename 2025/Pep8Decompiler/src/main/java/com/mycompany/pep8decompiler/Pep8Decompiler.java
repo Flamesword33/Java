@@ -15,8 +15,31 @@ package com.mycompany.pep8decompiler;
  *   print output
  */
 public class Pep8Decompiler {
+    static String Pep_File = "";
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        int counter = 0;
+        Boolean isDone = false;
+        while(isDone == false){
+            //get 2 Hex
+            //read 2 hex
+            //if instruction needs, get 4 Hex
+            //output instruction
+            
+            //end condition
+            if(counter == Pep_File.length()){
+                isDone = true;
+            }
+        }
     }
+    
+    public static char read_input(int cursor){
+        return Pep_File.charAt(cursor);
+    }//read_input
+    
+    public static String interpet_hex(String hex){
+        String code = "";
+        //switch here to read 00 to FF
+        return code;
+    }//interpret_hex
 }
