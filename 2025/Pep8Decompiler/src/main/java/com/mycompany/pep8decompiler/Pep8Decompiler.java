@@ -2,10 +2,10 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
 
-package com.mycompany.pep8binaryconverter;
+package com.mycompany.pep8decompiler;
 
 /**
- * Pep8BinaryConverter.java
+ * Pep8Decompiler.java
  * @date November 11, 2025
  * @author Nathan Pelletier
  * 
@@ -14,7 +14,7 @@ package com.mycompany.pep8binaryconverter;
  *   inline string input
  *   print output
  */
-public class Pep8BinaryConverter {
+public class Pep8Decompiler {
 
     public static void main(String[] args) {
         System.out.println("Hello World!");
