@@ -19,9 +19,12 @@ public class Pep8Decompiler {
 
     public static void main(String[] args) {
         int counter = 0;
+        String current_hex;
         Boolean isDone = false;
         while(isDone == false){
-            //get 2 Hex
+            
+            current_hex = read_input(counter);
+            counter = counter + 3;
             //read 2 hex
             //if instruction needs, get 4 Hex
             //output instruction
@@ -33,8 +36,11 @@ public class Pep8Decompiler {
         }
     }
     
-    public static char read_input(int cursor){
-        return Pep_File.charAt(cursor);
+    public static String read_input(int cursor){
+        char current_char = Pep_File.charAt(cursor);
+        char second_char = Pep_File.charAt(cursor +1);
+        String hex = new StringBuilder().append(current_char).append(second_char).toString();
+        return hex;
     }//read_input
     
     public static String interpet_hex(String hex){
